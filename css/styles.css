@@ -1,0 +1,273 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    padding: 10px;
+}
+
+.header {
+    background-color:#334256;
+    color: white;
+    min-height: 65px;
+    padding: 15px;
+    border-radius: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 22px;
+}
+
+.hero {
+    background-color: #d9eaff;
+    color: #445EA3;
+    text-align: center;
+
+    padding: 35px 15px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.hero button {
+    background-color: #2563EC;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.card {
+    background-color: #DCFCE7;
+    color: #166534;
+    text-align: center;
+    padding: 30px 10px;
+    border-radius: 5px;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.about {
+    background-color: #F3E8FF;
+    color:#8345B8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.about h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    background-color: #ddd6fa;
+    padding: 25px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.about p {
+    font-size: 13px;
+}
+
+.call-to-action {
+    background-color: #fff4c7;
+    color: #92400e;
+    text-align: center;
+    padding: 25px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.call-to-action h2 {
+    font-size: 18px;
+}
+
+.footer {
+    background-color: #334256;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.footer h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.footer p {
+    font-size: 13px;
+}
+
+@media screen and (max-width: 900px) {
+
+    .header {
+        min-height: 60px;
+    }
+
+    .navigation {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .card {
+        padding: 20px 10px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 3px;
+    }
+
+    .header {
+        min-height: 38px;
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .menu-icon {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 15px 10px;
+    }
+
+    .hero h2 {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .hero p {
+        font-size: 9px;
+        margin-bottom: 8px;
+    }
+
+    .hero button {
+        width: 100%;
+        padding: 7px;
+        font-size: 9px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .card {
+        padding: 12px 10px;
+    }
+
+    .card h3 {
+        font-size: 11px;
+        margin-bottom: 4px;
+    }
+
+    .card p {
+        font-size: 9px;
+    }
+
+    .about {
+        padding: 12px;
+    }
+
+    .about h2 {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .about-image {
+        padding: 12px;
+        font-size: 9px;
+    }
+
+    .about p {
+        font-size: 9px;
+    }
+
+    .call-to-action {
+        padding: 12px;
+    }
+
+    .call-to-action h2 {
+        font-size: 12px;
+    }
+
+    .footer {
+        padding: 12px;
+    }
+
+    .footer h3 {
+        font-size: 11px;
+    }
+
+    .footer p {
+        font-size: 9px;
+    }
+
+}
